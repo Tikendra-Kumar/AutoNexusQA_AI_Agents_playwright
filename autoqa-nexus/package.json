@@ -1,0 +1,21 @@
+{
+  "name": "autoqa-nexus",
+  "version": "1.0.0",
+  "description": "AI QA agent (Gemini): inspects a page, writes Playwright tests, runs them, and reports bugs.",
+  "main": "src/agent.js",
+  "type": "commonjs",
+  "scripts": {
+    "agent": "node src/agent.js",
+    "test": "playwright test",
+    "ui": "node src/server.js",
+    "qa": "node src/runTests.js",
+    "report": "node src/bugReport.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
